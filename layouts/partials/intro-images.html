@@ -12,10 +12,14 @@
 						</div>
 
 						<div class="column is-12-touch is-6-fullhd" data-aos="fade-right">
-							<div class="image bg-image is-5by4 has-rounded-corners">
+							<div class="image bg-image about-media is-5by4 has-rounded-corners">
 								<img src='{{ .Params.image }}'
 									alt="{{ if .Site.Params.seo }}{{ .Site.Params.seo|humanize }}{{ else }}{{ .Site.Params.industry|humanize}}{{ end }} in {{ .Site.Params.towncity }}{{ if .Site.Params.county }} and {{ .Site.Params.county }} {{- end }}" 
 									title="{{ if .Site.Params.seo }}{{ .Site.Params.seo|humanize }}{{ else }}{{ .Site.Params.industry|humanize}}{{ end }} in {{ .Site.Params.towncity }}{{ if .Site.Params.county }} and {{ .Site.Params.county }} {{- end }}"/>
+									<div class="about-stat">
+										<strong>5.0 <i class="fas fa-star"></i></strong>
+										<span>Rated by local customers</span>
+									</div>
 							</div>
 						</div>
 					</div>

@@ -1460,6 +1460,32 @@ strong {
     }
 }
 
+.about-media { 
+    position: relative;
+}
+
+.about-stat {
+    position: absolute;
+    right: -22px;
+    top: 22px;
+    background: $secondary;
+    color: #fff;
+    border-radius: 5px;
+    padding: 20px 22px;
+    text-align: center;
+
+    @include until($desktop){
+        right: -12px;
+        top: 12px;
+    }
+}
+
+
+.about-stat strong { display: block; font-size: 2rem; line-height: 1; }
+.about-stat strong i { color: $primary; font-size: 1.375rem; vertical-align: 2px; }
+.about-stat span { display: block; margin-top: 8px; font-size: 0.8125rem; color: rgba(255,255,255,0.7); max-width: 120px; line-height: 1.4; }
+
+
 // Customer Reviews 
 .review {
 
